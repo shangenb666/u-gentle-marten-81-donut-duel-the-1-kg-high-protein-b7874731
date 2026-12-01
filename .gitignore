@@ -1,0 +1,5 @@
+# Local build outputs, the unpacked kit, and submission artifacts.
+u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731-kit/
+out/
+transcripts.tar.gz
+muse-usage*.jsonl
